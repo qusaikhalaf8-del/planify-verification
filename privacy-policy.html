@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planify Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 720px; margin: 0 auto; padding: 32px 20px 64px;
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #0f172a; background: #f0f3f9;
+  }
+  h1 { font-size: 30px; line-height: 1.2; }
+  h2 { font-size: 21px; margin-top: 36px; }
+  a { color: #1e3a8a; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6eaf2; background: #0b0f1d; }
+    a { color: #8af0e8; }
+  }
+</style>
+</head>
+<body>
+<!-- Keep this text the same as in lib/features/main/privacy_policy_screen.dart. -->
+<h1>Planify Privacy Policy</h1>
+<p>Last updated: 23 December 2026</p>
+
+<p>Planify stores the data needed to provide its features, including profile information, tasks, notes, schedules, habits, water settings, and theme preferences.</p>
+<p>Your data is stored using Supabase backend services. This allows your information to be saved securely and accessed again when you log in.</p>
+<p>Planify does not sell your personal data. Planify does not share your personal data with advertisers.</p>
+<p>Your notes, tasks, schedules, and preferences are used only to provide app functionality.</p>
+
+<h2>Voice typing</h2>
+<p>You can write a note by speaking. Planify uses the microphone only while voice typing is on. Your speech is turned into text by the speech recognition service of your phone, for example Google's, which may process the audio on its own servers under its own privacy policy. Planify does not record or store the audio. Only the text is saved in your note.</p>
+
+<h2>Planify Intelligence</h2>
+<p>Planify Intelligence is an optional assistant. Nothing is sent to it unless you write it a message.</p>
+<p>When you send a message, Planify's server uses your account to look up what is needed to answer. The following is then sent to OpenAI, the company whose language model writes the answer:</p>
+<ul>
+  <li>your message and up to 10 recent messages of the same conversation, which can include note text from earlier answers</li>
+  <li>your time and day</li>
+  <li>matching tasks: titles, dates, alerts and whether they are done</li>
+  <li>matching schedule items: titles, times, locations, categories, reminders and whether they are done today</li>
+  <li>matching habits: titles, categories, targets, days, reminders, streaks and progress of the last 7 days</li>
+  <li>matching notes: titles, edit dates and text</li>
+</ul>
+<p>Notes are searched on Planify's server first. Only text from notes that match your request is sent, with a limit for each message. Your whole notes collection is never sent. If you ask which notes you have, up to 10 titles are sent for each search. Matching is automatic, so a note can sometimes match that you did not have in mind.</p>
+<p>Pictures and other attachments in your notes are not sent. Your name, email address and password are not sent, unless you wrote them in a message, task, schedule item or note yourself. Please do not ask the assistant about content that you do not want OpenAI to process.</p>
+<p>OpenAI processes this data under its own terms and may keep it for a limited time, for example to detect misuse.</p>
+<p>Planify does not store your conversations with the assistant on its servers. It keeps a record of when you sent messages, for up to 30 days, and of which changes were made, without titles or text, for up to 90 days. These old records are removed the next time you use the assistant. To recover from interruptions, your phone keeps recent changes, including their text, until you log out.</p>
+<p>If you report an answer, that answer, your message before it, the reason and your comment are stored on Planify's server, together with your account ID, so that the developer can read them and improve the assistant. They can include text from your notes and plans. Reports are kept until they are no longer needed, and at the latest until you delete your account.</p>
+<p>The assistant can make mistakes. Please check important answers.</p>
+
+<h2>Your choices</h2>
+<p>You can edit or delete your content inside the app. You may also log out from your account at any time.</p>
+
+<h2 id="delete-account">Delete your Planify account</h2>
+<p><strong>In the app:</strong> open Profile, scroll to Account, tap "Delete account" and type DELETE to confirm. Your account is deleted right away.</p>
+<p><strong>Without the app:</strong> send an email to <a href="mailto:qusai.dev8@gmail.com?subject=Delete%20my%20Planify%20account">qusai.dev8@gmail.com</a> with the subject "Delete my Planify account", from the email address of your account. Your account is deleted within 30 days.</p>
+<p>This permanently removes your account, profile, tasks, notes, pictures in notes, habits, schedules, assistant records and reports from Planify's database and file storage. It cannot be undone. Backups made by the hosting provider can keep a copy for a limited time.</p>
+
+<h2>Changes and contact</h2>
+<p>Planify may improve or update its features over time. This policy may also be updated when needed.</p>
+<p>Questions about privacy: <a href="mailto:qusai.dev8@gmail.com">qusai.dev8@gmail.com</a></p>
+</body>
+</html>
